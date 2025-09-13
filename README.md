@@ -1,1 +1,1 @@
-# ESLint + Prettier Boilerplate
+[Aricle](https://buildui.com/posts/toast-messages-in-react-server-components?utm_source=convertkit&utm_medium=email&utm_campaign=%E2%9A%9B%EF%B8%8F%20This%20Week%20In%20React%20#230:%20Next.js,%20Turbopack,%20Rspack,%20Activity,%20RSC,%20oRPC,%20tweakcn%20%7C%20Expo,%20Fantom,%20FlashList,%20SVG,%20Tracy,%20New%20Arch,%20Radon%20%7C%20TC39,%20Temporal,%20Zod,%20Bare,%20Rolldown,%20CSS%20Functions%20-%2017299600)
